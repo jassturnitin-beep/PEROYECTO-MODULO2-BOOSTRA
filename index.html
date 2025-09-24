@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Módulo 2 - Programación Web</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- Open Iconic -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/open-iconic/1.1.1/font/css/open-iconic-bootstrap.min.css" />
+</head>
+<body>
+
+  <!-- Barra de Navegación -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <a class="navbar-brand" href="#">Mi Tienda</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active"><a class="nav-link" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <div class="jumbotron jumbotron-fluid text-white text-center" style="background: url('img/imagen1.jpg') center/cover no-repeat; margin-top: 56px;">
+    <div class="container">
+      <h1 class="display-4">Bienvenido a Mi Tienda</h1>
+      <p class="lead">Los mejores productos al mejor precio</p>
+    </div>
+  </div>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="#">Inicio</a></li>
+      <li class="breadcrumb-item"><a href="#">Productos</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Listado</li>
+    </ol>
+  </nav>
+
+  <div class="container my-4">
+    <!-- Tabla con scroll -->
+    <h2 class="mb-3">Tabla de Productos</h2>
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover">
+        <thead class="thead-dark">
+          <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="oi oi-basket"></span> Laptop</td>
+            <td>$800</td>
+            <td>Disponible</td>
+            <td><button class="btn btn-sm btn-success">Comprar</button></td>
+          </tr>
+          <tr>
+            <td><span class="oi oi-monitor"></span> Monitor</td>
+            <td>$200</td>
+            <td>Pocas unidades</td>
+            <td><button class="btn btn-sm btn-success">Comprar</button></td>
+          </tr>
+          <tr>
+            <td><span class="oi oi-phone"></span> Smartphone</td>
+            <td>$500</td>
+            <td>Agotado</td>
+            <td><button class="btn btn-sm btn-secondary" disabled>No disponible</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Cards -->
+    <h2 class="mt-5 mb-3">Productos Destacados</h2>
+    <div class="card-deck">
+      <div class="card">
+        <img src="img/imagen2.jpg" class="card-img-top" alt="Producto 1">
+        <div class="card-body">
+          <h5 class="card-title">Producto 1</h5>
+          <p class="card-text">Descripción breve del producto 1.</p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Precio: $150</small>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/imagen3.jpg" class="card-img-top" alt="Producto 2">
+        <div class="card-body">
+          <h5 class="card-title">Producto 2</h5>
+          <p class="card-text">Descripción breve del producto 2.</p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Precio: $250</small>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/imagen4.jpg" class="card-img-top" alt="Producto 3">
+        <div class="card-body">
+          <h5 class="card-title">Producto 3</h5>
+          <p class="card-text">Descripción breve del producto 3.</p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Precio: $300</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulario -->
+    <h2 class="mt-5 mb-3">Contáctanos</h2>
+    <form>
+      <div class="form-group">
+        <label for="email">Correo electrónico</label>
+        <input type="email" class="form-control" id="email" placeholder="Ingresa tu correo">
+      </div>
+      <div class="form-group">
+        <label for="opciones">Selecciona una opción</label>
+        <select class="form-control" id="opciones">
+          <option>Consulta</option>
+          <option>Comentario</option>
+          <option>Suscripción</option>
+        </select>
+      </div>
+      <div class="form-group form-check">
+        <input type="checkbox" class="form-check-input" id="check">
+        <label class="form-check-label" for="check">Acepto términos y condiciones</label>
+      </div>
+      <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <input type="text" class="form-control" id="nombre" placeholder="Tu nombre">
+      </div>
+      <div class="form-group">
+        <label for="mensaje">Mensaje</label>
+        <textarea class="form-control" id="mensaje" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p>&copy; 2025 Mi Tienda - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
